@@ -1,0 +1,1134 @@
+{
+  "users": [
+    {
+      "_id": "e754e1f485fc704fd90ea347",
+      "name": "Local Test",
+      "email": "localtest598767358@mail.com",
+      "passwordHash": "$2a$10$N1gPi5ycne6GTTPHaHgy4.gF0p.FKpAkfwxXtp65OyjT6i.UWqVQS",
+      "role": "patient",
+      "createdAt": "2026-02-13T04:26:08.373Z",
+      "updatedAt": "2026-02-13T04:26:08.373Z"
+    },
+    {
+      "_id": "b8bb37daa5098368c995ec00",
+      "name": "Local Test",
+      "email": "localtest873686762@mail.com",
+      "passwordHash": "$2a$10$c.EuM3/5R19XpPkQR0zZ3esvObX0R8jqiw.gIVNE8FbqFjZ0HiCCW",
+      "role": "patient",
+      "createdAt": "2026-02-13T04:27:15.687Z",
+      "updatedAt": "2026-02-13T04:27:15.687Z"
+    },
+    {
+      "_id": "5cbf802ebad80b2422c5583e",
+      "name": "Route Check",
+      "email": "routecheck2099221807@mail.com",
+      "passwordHash": "$2a$10$sPo8fLf1vtUD5Ymswfd1zOvDw/qrsAoctLqO.xHo/RcfU1CXgld56",
+      "role": "doctor",
+      "createdAt": "2026-02-13T04:27:50.523Z",
+      "updatedAt": "2026-02-13T04:27:50.523Z"
+    },
+    {
+      "_id": "b31b631a927af3e79794d9fb",
+      "name": "Doc",
+      "email": "doc433343356@mail.com",
+      "passwordHash": "$2a$10$eIW8A2NJuAzjvDZp5UM1oOrEcUkZ/yBE/1Oqs9XwzZcz.JwrLM5T.",
+      "role": "doctor",
+      "createdAt": "2026-02-13T04:28:27.598Z",
+      "updatedAt": "2026-02-13T04:28:27.598Z"
+    },
+    {
+      "_id": "4910c6cba1670904560014cf",
+      "name": "Pat One",
+      "email": "pat1392890856@mail.com",
+      "passwordHash": "$2a$10$3pewPezqitaC1YZ7xRwyae1DfpwX/SwGsu0q2P2J0KeI1oqjCq9aa",
+      "role": "patient",
+      "createdAt": "2026-02-13T04:28:27.879Z",
+      "updatedAt": "2026-02-13T04:28:27.879Z"
+    },
+    {
+      "_id": "0c2aaf4988255d613796d28d",
+      "name": "Doc",
+      "email": "doc1747873478@mail.com",
+      "passwordHash": "$2a$10$HuRQMutuSx5bLy4CS4oyAetQbQdtsnPVZQLTmQJNPmhYoSgMKEZLK",
+      "role": "doctor",
+      "createdAt": "2026-02-13T04:29:07.744Z",
+      "updatedAt": "2026-02-13T04:29:07.744Z"
+    },
+    {
+      "_id": "fa381f76913a9ac68b7a74d6",
+      "name": "Pat One",
+      "email": "pat728946918@mail.com",
+      "passwordHash": "$2a$10$VkdkYJ5.JJzhN5RjtwgB2ulmtwaB5hZttn78HGpayUn4o3jbzOhKW",
+      "role": "patient",
+      "createdAt": "2026-02-13T04:29:08.062Z",
+      "updatedAt": "2026-02-13T04:29:08.062Z"
+    },
+    {
+      "_id": "fcc070ddd66ed5c2731f392f",
+      "name": "John Doe",
+      "email": "dic@gmail.com",
+      "passwordHash": "$2a$10$Jfhwa3Y4Lgi7LGoO/LZd1u0/TFf4FOupCMAJAAQ20HNCkNKtEkPzW",
+      "role": "patient",
+      "createdAt": "2026-02-13T04:33:21.338Z",
+      "updatedAt": "2026-02-13T04:34:22.294Z"
+    },
+    {
+      "_id": "4013f1a90e19554fe979d4da",
+      "name": "div",
+      "email": "divya@gmail.com",
+      "passwordHash": "$2a$10$eiCo8ivIiW2C1GwjXgwb8ewB33b7Ww8zpU8Z0nAo3RKa1E6xEuQGK",
+      "role": "admin",
+      "createdAt": "2026-02-13T04:35:19.518Z",
+      "updatedAt": "2026-02-13T04:35:19.518Z"
+    },
+    {
+      "_id": "be3fa09f262e49e4d5bf40b1",
+      "name": "jeremy",
+      "email": "jeremy@gmail.com",
+      "passwordHash": "$2a$10$CKMwKWT6nM91erRyeBx1MOm2fMXM7RwEhFBJXu8z2IeDLHi./SO62",
+      "role": "patient",
+      "createdAt": "2026-02-13T04:36:04.993Z",
+      "updatedAt": "2026-02-13T04:36:04.993Z"
+    },
+    {
+      "_id": "b3412e58a9d02df98c588da5",
+      "name": "John Doe",
+      "email": "deebika@gmail.com",
+      "passwordHash": "$2a$10$of6BH4NoVwkdi.FnunPQV.FK2TE61vzVKOSxpds.xVc4eWRrPYZ4K",
+      "role": "patient",
+      "createdAt": "2026-02-13T04:40:55.473Z",
+      "updatedAt": "2026-02-13T04:42:50.823Z"
+    },
+    {
+      "_id": "9e13c217538f7ff42fc59a31",
+      "name": "d",
+      "email": "deekiba@gmail.com",
+      "passwordHash": "$2a$10$p.DY24pTA5c04Zb71IEmPO.Q7.QadK1KdudSVTwexC4yZZ2Bfq7SS",
+      "role": "admin",
+      "createdAt": "2026-02-13T04:45:04.041Z",
+      "updatedAt": "2026-02-13T04:45:04.041Z"
+    },
+    {
+      "_id": "5b94b4f6558858844fa5e267",
+      "name": "bb",
+      "email": "div456@gmail.com",
+      "passwordHash": "$2a$10$g2z16mIpwmqT8mnsuXe.8.bNi5liGAYhA98sKhDt.ZK4XlzrG62PC",
+      "role": "doctor",
+      "createdAt": "2026-02-13T08:30:10.325Z",
+      "updatedAt": "2026-02-13T08:30:10.325Z"
+    },
+    {
+      "_id": "1ba2715ad20f32e276284b2e",
+      "name": "divya",
+      "email": "div@gmail.com",
+      "passwordHash": "$2a$10$A./.OifPq87GbNc4cHMViOUudR0KNmoS6yqF3l39OP.5jiu0SxirG",
+      "role": "patient",
+      "createdAt": "2026-02-13T08:54:45.250Z",
+      "updatedAt": "2026-02-13T08:54:45.250Z"
+    },
+    {
+      "_id": "b1573b0bb9a5f2cd7b9d02f7",
+      "name": "Test User",
+      "email": "testuser_1773432875@example.com",
+      "passwordHash": "$2a$10$fOVV4TzzOXhe9C2OB0YtpO.4ymW9u8hAkGMTrYS6f.pb0JntEjlGK",
+      "role": "patient",
+      "createdAt": "2026-03-13T14:44:35.188Z",
+      "updatedAt": "2026-03-13T14:44:35.188Z"
+    },
+    {
+      "_id": "7ac359edf290a540a7c3e806",
+      "name": "BIORAD VARIANT - II Haemoglobin Testing System",
+      "email": "divyakaruppusamy97@gmail.com",
+      "passwordHash": "$2a$10$S2bBrQ0Uguw8FAWscK42buzQu7xT4WclFHiKXmNHs0u2p5j0HoyFS",
+      "role": "patient",
+      "createdAt": "2026-03-13T14:46:01.094Z",
+      "updatedAt": "2026-03-13T15:30:05.744Z"
+    },
+    {
+      "_id": "fb1c9a247d8315368997144b",
+      "name": "hh",
+      "email": "24149012@drngpit.ac.in",
+      "passwordHash": "$2a$10$NG.0xpe/Vll03h/oZuU06ehxU5r17bMuE.xdjRRHTBigiupjWcTKS",
+      "role": "doctor",
+      "createdAt": "2026-03-13T14:48:15.481Z",
+      "updatedAt": "2026-03-13T14:48:15.481Z"
+    },
+    {
+      "_id": "348456bcdf2f8392d129ed5e",
+      "name": "Doctor Verify",
+      "email": "doctor_1773434778@example.com",
+      "passwordHash": "$2a$10$LdCEyKoT3imyELRWWmB.zuOW1eDTdl2suMUx2uAuoun0LW7HQ15kS",
+      "role": "doctor",
+      "createdAt": "2026-03-13T15:16:18.072Z",
+      "updatedAt": "2026-03-13T15:16:18.072Z"
+    },
+    {
+      "_id": "41742667b9beb9787be1ea76",
+      "name": "Doctor JSON",
+      "email": "doctor_json_1773434887@example.com",
+      "passwordHash": "$2a$10$Ecc6Jyyo1J1ogEDzokTD6OPrRl5apqgo4hU87KoVVRvnPBw0ul6W2",
+      "role": "doctor",
+      "createdAt": "2026-03-13T15:18:07.477Z",
+      "updatedAt": "2026-03-13T15:18:07.477Z"
+    },
+    {
+      "_id": "505dfb786da950bcc8ad37cb",
+      "name": "Doctor JSON2",
+      "email": "doctor_json2_1773434919@example.com",
+      "passwordHash": "$2a$10$ro9CTZGCn7iEur0Ky47f1u1i1NJERXg4rHXqxcUkMu3AvrlH/1sOq",
+      "role": "doctor",
+      "createdAt": "2026-03-13T15:18:39.441Z",
+      "updatedAt": "2026-03-13T15:18:39.441Z"
+    },
+    {
+      "_id": "193b8d4bcec9848a2f377110",
+      "name": "Doctor Voice",
+      "email": "doctor_voice_1773434937@example.com",
+      "passwordHash": "$2a$10$ojyhD5/9c/f3iFDTQez1Mu6FqNYRwtH3eTHV34tiV7Y7hG67qp3rK",
+      "role": "doctor",
+      "createdAt": "2026-03-13T15:18:57.359Z",
+      "updatedAt": "2026-03-13T15:18:57.359Z"
+    }
+  ],
+  "patientProfiles": [
+    {
+      "_id": "8aa5537d9f227fa0dfac9bb5",
+      "user": "e754e1f485fc704fd90ea347",
+      "demographics": {},
+      "history": {},
+      "createdAt": "2026-02-13T04:26:08.376Z",
+      "updatedAt": "2026-02-13T04:26:08.376Z"
+    },
+    {
+      "_id": "b5af825315c274214aab8a05",
+      "user": "b8bb37daa5098368c995ec00",
+      "demographics": {},
+      "history": {},
+      "createdAt": "2026-02-13T04:27:15.689Z",
+      "updatedAt": "2026-02-13T04:27:15.689Z"
+    },
+    {
+      "_id": "2fff11622e17d99f0e08804e",
+      "user": "4910c6cba1670904560014cf",
+      "demographics": {},
+      "history": {},
+      "createdAt": "2026-02-13T04:28:27.881Z",
+      "updatedAt": "2026-02-13T04:28:27.881Z"
+    },
+    {
+      "_id": "29fc62b266f7787530dab466",
+      "user": "fa381f76913a9ac68b7a74d6",
+      "demographics": {},
+      "history": {},
+      "createdAt": "2026-02-13T04:29:08.064Z",
+      "updatedAt": "2026-02-13T04:29:08.064Z"
+    },
+    {
+      "_id": "fc9e07cd1ee17f0cbd574de6",
+      "user": "fcc070ddd66ed5c2731f392f",
+      "demographics": {
+        "gender": "Male"
+      },
+      "history": {},
+      "createdAt": "2026-02-13T04:33:21.350Z",
+      "updatedAt": "2026-02-13T04:34:22.276Z"
+    },
+    {
+      "_id": "49ce2372d004267aea3d3d22",
+      "user": "be3fa09f262e49e4d5bf40b1",
+      "demographics": {},
+      "history": {},
+      "createdAt": "2026-02-13T04:36:05.005Z",
+      "updatedAt": "2026-02-13T04:36:05.005Z"
+    },
+    {
+      "_id": "c80d4cc4ad286787904d6f3b",
+      "user": "b3412e58a9d02df98c588da5",
+      "demographics": {
+        "gender": "Male"
+      },
+      "history": {},
+      "createdAt": "2026-02-13T04:40:55.480Z",
+      "updatedAt": "2026-02-13T04:42:50.813Z"
+    },
+    {
+      "_id": "eabec122a2b7304d54fc4866",
+      "user": "1ba2715ad20f32e276284b2e",
+      "demographics": {},
+      "history": {},
+      "createdAt": "2026-02-13T08:54:45.260Z",
+      "updatedAt": "2026-02-13T08:54:45.260Z"
+    },
+    {
+      "_id": "e5513e32c11e01d8e9b646e6",
+      "user": "b1573b0bb9a5f2cd7b9d02f7",
+      "demographics": {},
+      "history": {},
+      "createdAt": "2026-03-13T14:44:35.192Z",
+      "updatedAt": "2026-03-13T14:44:35.192Z"
+    },
+    {
+      "_id": "c59733db1972cb5216939562",
+      "user": "7ac359edf290a540a7c3e806",
+      "demographics": {
+        "age": 47,
+        "gender": "Tube Number:2"
+      },
+      "history": {},
+      "createdAt": "2026-03-13T14:46:01.099Z",
+      "updatedAt": "2026-03-13T15:30:05.732Z"
+    }
+  ],
+  "medicalReports": [
+    {
+      "_id": "1e45971c467c73a50563f5e4",
+      "patient": "fa381f76913a9ac68b7a74d6",
+      "doctor": "0c2aaf4988255d613796d28d",
+      "fileUrl": "",
+      "fileName": "",
+      "diagnosis": "Mild anemia",
+      "treatmentNotes": "Iron rich diet",
+      "prescription": "Ferrous sulfate",
+      "reportType": "Lab",
+      "aiSummary": null,
+      "createdByPatient": false,
+      "createdAt": "2026-02-13T04:29:08.080Z",
+      "updatedAt": "2026-02-13T04:29:08.080Z"
+    },
+    {
+      "_id": "06421f48b8b0d34ec879e746",
+      "patient": "fcc070ddd66ed5c2731f392f",
+      "doctor": null,
+      "fileUrl": "/uploads/1770957217747-277272296.pdf",
+      "fileName": "amia_2012_symp_1269.pdf",
+      "diagnosis": "Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX",
+      "treatmentNotes": "Routine GP follow-up advised with adherence to treatment.",
+      "prescription": "No explicit prescription detected in uploaded report.",
+      "reportType": "General",
+      "aiSummary": {
+        "clinical_summary": "Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX",
+        "patient_friendly_summary": "Summary based on uploaded report: Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedi",
+        "risk_flags": [],
+        "recommended_followup": "Routine GP follow-up advised with adherence to treatment.",
+        "extracted_report_fields": {
+          "diagnosis": "",
+          "treatment_notes": "",
+          "prescription": "",
+          "report_type": "General",
+          "key_findings": [
+            "Patient uploaded record",
+            "Duplicate Patient Records – Implication for Missed Laboratory Results",
+            "Erel Joffe MD MS",
+            "School of Biomedical Informatics, The University of Texas, Health Science Center in Houston,",
+            "TX",
+            "Charles F. Bearden MLS MA",
+            "School of Biomedical Informatics, The University of Texas, Health Science Center in Houston,",
+            "TX"
+          ]
+        },
+        "patient_details": {
+          "name": "",
+          "age": 0,
+          "date_of_birth": "",
+          "gender": "",
+          "blood_type": "",
+          "phone": "",
+          "address": "",
+          "identification_number": ""
+        },
+        "gp_template": {
+          "patient_demographics": {
+            "name": "",
+            "date_of_birth": "",
+            "gender": "",
+            "identification_number": ""
+          },
+          "medical_history": {
+            "past_medical_history": "",
+            "family_history": "",
+            "social_history": "",
+            "allergies": ""
+          },
+          "current_clinical_status": {
+            "chief_complaint": "",
+            "history_of_present_illness": "",
+            "medications": ""
+          },
+          "diagnostic_findings": {
+            "laboratory_tests": "",
+            "imaging_studies": "",
+            "specialist_consultations": ""
+          },
+          "assessment": {
+            "diagnoses": "",
+            "problem_list": ""
+          },
+          "plan_of_care": {
+            "treatment_plan": "",
+            "rehabilitation_plan": "",
+            "prognosis": ""
+          },
+          "progress_notes": {
+            "clinical_progress": "",
+            "updates_to_plan_of_care": ""
+          },
+          "summary_and_recommendations": {
+            "executive_summary": "Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX",
+            "recommendations": "Routine GP follow-up advised with adherence to treatment."
+          }
+        },
+        "gp_note_text": "Patient Demographics:\n- Name: Not documented\n- Date of Birth: Not documented\n- Gender: Not documented\n- Identification Number: Not documented\n\nMedical History:\n- Past Medical History: Not documented\n- Family History: Not documented\n- Social History: Not documented\n- Allergies: Not documented\n\nCurrent Clinical Status:\n- Chief Complaint: Not documented\n- History of Present Illness: Not documented\n- Medications: Not documented\n\nDiagnostic Findings:\n- Laboratory Tests: Not documented\n- Imaging Studies: Not documented\n- Specialist Consultations: Not documented\n\nAssessment:\n- Diagnoses: Not documented\n- Problem List: Not documented\n\nPlan of Care:\n- Treatment Plan: Not documented\n- Rehabilitation Plan: Not documented\n- Prognosis: Not documented\n\nProgress Notes:\n- Clinical Progress: Not documented\n- Updates to Plan of Care: Not documented\n\nSummary and Recommendations:\n- Executive Summary: Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX\n- Recommendations: Routine GP follow-up advised with adherence to treatment."
+      },
+      "createdByPatient": true,
+      "createdAt": "2026-02-13T04:33:37.824Z",
+      "updatedAt": "2026-02-13T04:33:38.356Z"
+    },
+    {
+      "_id": "930647eb9a02e490a71ccedc",
+      "patient": "b3412e58a9d02df98c588da5",
+      "doctor": null,
+      "fileUrl": "/uploads/1770957668534-853251688.pdf",
+      "fileName": "amia_2012_symp_1269.pdf",
+      "diagnosis": "Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX",
+      "treatmentNotes": "Routine GP follow-up advised with adherence to treatment.",
+      "prescription": "No explicit prescription detected in uploaded report.",
+      "reportType": "General",
+      "aiSummary": {
+        "clinical_summary": "Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX",
+        "patient_friendly_summary": "Summary based on uploaded report: Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedi",
+        "risk_flags": [],
+        "recommended_followup": "Routine GP follow-up advised with adherence to treatment.",
+        "extracted_report_fields": {
+          "diagnosis": "",
+          "treatment_notes": "",
+          "prescription": "",
+          "report_type": "General",
+          "key_findings": [
+            "Patient uploaded record",
+            "Duplicate Patient Records – Implication for Missed Laboratory Results",
+            "Erel Joffe MD MS",
+            "School of Biomedical Informatics, The University of Texas, Health Science Center in Houston,",
+            "TX",
+            "Charles F. Bearden MLS MA",
+            "School of Biomedical Informatics, The University of Texas, Health Science Center in Houston,",
+            "TX"
+          ]
+        },
+        "patient_details": {
+          "name": "",
+          "age": 0,
+          "date_of_birth": "",
+          "gender": "",
+          "blood_type": "",
+          "phone": "",
+          "address": "",
+          "identification_number": ""
+        },
+        "gp_template": {
+          "patient_demographics": {
+            "name": "",
+            "date_of_birth": "",
+            "gender": "",
+            "identification_number": ""
+          },
+          "medical_history": {
+            "past_medical_history": "",
+            "family_history": "",
+            "social_history": "",
+            "allergies": ""
+          },
+          "current_clinical_status": {
+            "chief_complaint": "",
+            "history_of_present_illness": "",
+            "medications": ""
+          },
+          "diagnostic_findings": {
+            "laboratory_tests": "",
+            "imaging_studies": "",
+            "specialist_consultations": ""
+          },
+          "assessment": {
+            "diagnoses": "",
+            "problem_list": ""
+          },
+          "plan_of_care": {
+            "treatment_plan": "",
+            "rehabilitation_plan": "",
+            "prognosis": ""
+          },
+          "progress_notes": {
+            "clinical_progress": "",
+            "updates_to_plan_of_care": ""
+          },
+          "summary_and_recommendations": {
+            "executive_summary": "Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX",
+            "recommendations": "Routine GP follow-up advised with adherence to treatment."
+          }
+        },
+        "gp_note_text": "Patient Demographics:\n- Name: Not documented\n- Date of Birth: Not documented\n- Gender: Not documented\n- Identification Number: Not documented\n\nMedical History:\n- Past Medical History: Not documented\n- Family History: Not documented\n- Social History: Not documented\n- Allergies: Not documented\n\nCurrent Clinical Status:\n- Chief Complaint: Not documented\n- History of Present Illness: Not documented\n- Medications: Not documented\n\nDiagnostic Findings:\n- Laboratory Tests: Not documented\n- Imaging Studies: Not documented\n- Specialist Consultations: Not documented\n\nAssessment:\n- Diagnoses: Not documented\n- Problem List: Not documented\n\nPlan of Care:\n- Treatment Plan: Not documented\n- Rehabilitation Plan: Not documented\n- Prognosis: Not documented\n\nProgress Notes:\n- Clinical Progress: Not documented\n- Updates to Plan of Care: Not documented\n\nSummary and Recommendations:\n- Executive Summary: Patient uploaded record Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX\n- Recommendations: Routine GP follow-up advised with adherence to treatment."
+      },
+      "createdByPatient": true,
+      "createdAt": "2026-02-13T04:41:08.590Z",
+      "updatedAt": "2026-02-13T04:41:09.132Z"
+    },
+    {
+      "_id": "1d005c00e7d521bb30ff9e7f",
+      "patient": "e754e1f485fc704fd90ea347",
+      "doctor": "9e13c217538f7ff42fc59a31",
+      "fileUrl": "/uploads/1770958003467-119056251.pdf",
+      "fileName": "amia_2012_symp_1269.pdf",
+      "diagnosis": "Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Michael J. Byrne",
+      "treatmentNotes": "Routine GP follow-up advised with adherence to treatment.",
+      "prescription": "No explicit prescription detected in uploaded report.",
+      "reportType": "General",
+      "aiSummary": {
+        "clinical_summary": "Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Michael J. Byrne",
+        "patient_friendly_summary": "Summary based on uploaded report: Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The Uni",
+        "risk_flags": [],
+        "recommended_followup": "Routine GP follow-up advised with adherence to treatment.",
+        "extracted_report_fields": {
+          "diagnosis": "",
+          "treatment_notes": "",
+          "prescription": "",
+          "report_type": "General",
+          "key_findings": [
+            "Duplicate Patient Records – Implication for Missed Laboratory Results",
+            "Erel Joffe MD MS",
+            "School of Biomedical Informatics, The University of Texas, Health Science Center in Houston,",
+            "TX",
+            "Charles F. Bearden MLS MA",
+            "School of Biomedical Informatics, The University of Texas, Health Science Center in Houston,",
+            "TX",
+            "Michael J. Byrne"
+          ]
+        },
+        "patient_details": {
+          "name": "",
+          "age": 0,
+          "date_of_birth": "",
+          "gender": "",
+          "blood_type": "",
+          "phone": "",
+          "address": "",
+          "identification_number": ""
+        },
+        "gp_template": {
+          "patient_demographics": {
+            "name": "",
+            "date_of_birth": "",
+            "gender": "",
+            "identification_number": ""
+          },
+          "medical_history": {
+            "past_medical_history": "",
+            "family_history": "",
+            "social_history": "",
+            "allergies": ""
+          },
+          "current_clinical_status": {
+            "chief_complaint": "",
+            "history_of_present_illness": "",
+            "medications": ""
+          },
+          "diagnostic_findings": {
+            "laboratory_tests": "",
+            "imaging_studies": "",
+            "specialist_consultations": ""
+          },
+          "assessment": {
+            "diagnoses": "",
+            "problem_list": ""
+          },
+          "plan_of_care": {
+            "treatment_plan": "",
+            "rehabilitation_plan": "",
+            "prognosis": ""
+          },
+          "progress_notes": {
+            "clinical_progress": "",
+            "updates_to_plan_of_care": ""
+          },
+          "summary_and_recommendations": {
+            "executive_summary": "Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Michael J. Byrne",
+            "recommendations": "Routine GP follow-up advised with adherence to treatment."
+          }
+        },
+        "gp_note_text": "Patient Demographics:\n- Name: Not documented\n- Date of Birth: Not documented\n- Gender: Not documented\n- Identification Number: Not documented\n\nMedical History:\n- Past Medical History: Not documented\n- Family History: Not documented\n- Social History: Not documented\n- Allergies: Not documented\n\nCurrent Clinical Status:\n- Chief Complaint: Not documented\n- History of Present Illness: Not documented\n- Medications: Not documented\n\nDiagnostic Findings:\n- Laboratory Tests: Not documented\n- Imaging Studies: Not documented\n- Specialist Consultations: Not documented\n\nAssessment:\n- Diagnoses: Not documented\n- Problem List: Not documented\n\nPlan of Care:\n- Treatment Plan: Not documented\n- Rehabilitation Plan: Not documented\n- Prognosis: Not documented\n\nProgress Notes:\n- Clinical Progress: Not documented\n- Updates to Plan of Care: Not documented\n\nSummary and Recommendations:\n- Executive Summary: Duplicate Patient Records – Implication for Missed Laboratory Results Erel Joffe MD MS School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Charles F. Bearden MLS MA School of Biomedical Informatics, The University of Texas, Health Science Center in Houston, TX Michael J. Byrne\n- Recommendations: Routine GP follow-up advised with adherence to treatment."
+      },
+      "createdByPatient": false,
+      "createdAt": "2026-02-13T04:46:43.524Z",
+      "updatedAt": "2026-02-13T04:46:43.682Z"
+    },
+    {
+      "_id": "eb220c47d62fe49b66ffe4cd",
+      "patient": "7ac359edf290a540a7c3e806",
+      "doctor": null,
+      "fileUrl": "/uploads/1773413249390-480953824.pdf",
+      "fileName": "sterling-accuris-pathology-sample-report-unlocked.pdf",
+      "diagnosis": "Type 2 diabetes mellitus - uncontrolled",
+      "treatmentNotes": "Reinforce diabetic diet, medication adherence, foot care counseling, and glucose monitoring.",
+      "prescription": "Metformin 500 mg twice daily after meals",
+      "reportType": "Lab",
+      "aiSummary": {
+        "clinical_summary": "Patient uploaded record Hemoglobing/dL13.0 - 16.5 Colorimetric 14.5 RBC Countmillion/cmm4.5 - 5.5 Electrical impedance 4.79 Hematocrit%40 - 49",
+        "patient_friendly_summary": "Summary based on uploaded report: Patient uploaded record Hemoglobing/dL13.0 - 16.5 Colorimetric 14.5 RBC Countmillion/cmm4.5 - 5.5 Electrical impedance 4.79 Hematocrit%40 - 49",
+        "risk_flags": [
+          "LOW_OXYGEN",
+          "RENAL_MONITORING",
+          "GLUCOSE_POOR_CONTROL"
+        ],
+        "recommended_followup": "Close GP follow-up advised; monitor symptoms and urgent red flags.",
+        "extracted_report_fields": {
+          "diagnosis": "Type 2 diabetes mellitus - uncontrolled",
+          "treatment_notes": "Reinforce diabetic diet, medication adherence, foot care counseling, and glucose monitoring.",
+          "prescription": "Metformin 500 mg twice daily after meals",
+          "report_type": "Lab",
+          "key_findings": [
+            "Patient uploaded record",
+            "Hemoglobing/dL13.0 - 16.5",
+            "Colorimetric",
+            "14.5",
+            "RBC Countmillion/cmm4.5 - 5.5",
+            "Electrical impedance",
+            "4.79",
+            "Hematocrit%40 - 49"
+          ]
+        },
+        "patient_details": {
+          "name": "BIORAD VARIANT - II Haemoglobin Testing System",
+          "age": 47,
+          "date_of_birth": "Report Generated:     02/20/2023 14:04:40",
+          "gender": "Tube Number:2",
+          "blood_type": "",
+          "phone": "",
+          "address": "",
+          "identification_number": "Injection Number:     2575"
+        },
+        "gp_template": {
+          "patient_demographics": {
+            "name": "BIORAD VARIANT - II Haemoglobin Testing System",
+            "date_of_birth": "Report Generated:     02/20/2023 14:04:40",
+            "gender": "Tube Number:2",
+            "identification_number": "Injection Number:     2575"
+          },
+          "medical_history": {
+            "past_medical_history": "",
+            "family_history": "",
+            "social_history": "",
+            "allergies": ""
+          },
+          "current_clinical_status": {
+            "chief_complaint": "",
+            "history_of_present_illness": "",
+            "medications": "Metformin 500 mg twice daily after meals"
+          },
+          "diagnostic_findings": {
+            "laboratory_tests": "",
+            "imaging_studies": "",
+            "specialist_consultations": ""
+          },
+          "assessment": {
+            "diagnoses": "Type 2 diabetes mellitus - uncontrolled",
+            "problem_list": ""
+          },
+          "plan_of_care": {
+            "treatment_plan": "Reinforce diabetic diet, medication adherence, foot care counseling, and glucose monitoring.",
+            "rehabilitation_plan": "",
+            "prognosis": ""
+          },
+          "progress_notes": {
+            "clinical_progress": "",
+            "updates_to_plan_of_care": ""
+          },
+          "summary_and_recommendations": {
+            "executive_summary": "Patient uploaded record Hemoglobing/dL13.0 - 16.5 Colorimetric 14.5 RBC Countmillion/cmm4.5 - 5.5 Electrical impedance 4.79 Hematocrit%40 - 49",
+            "recommendations": "Close GP follow-up advised; monitor symptoms and urgent red flags."
+          }
+        },
+        "gp_note_text": "Patient Demographics:\n- Name: BIORAD VARIANT - II Haemoglobin Testing System\n- Date of Birth: Report Generated:     02/20/2023 14:04:40\n- Gender: Tube Number:2\n- Identification Number: Injection Number:     2575\n\nMedical History:\n- Past Medical History: Not documented\n- Family History: Not documented\n- Social History: Not documented\n- Allergies: Not documented\n\nCurrent Clinical Status:\n- Chief Complaint: Not documented\n- History of Present Illness: Not documented\n- Medications: Metformin 500 mg twice daily after meals\n\nDiagnostic Findings:\n- Laboratory Tests: Not documented\n- Imaging Studies: Not documented\n- Specialist Consultations: Not documented\n\nAssessment:\n- Diagnoses: Type 2 diabetes mellitus - uncontrolled\n- Problem List: Not documented\n\nPlan of Care:\n- Treatment Plan: Reinforce diabetic diet, medication adherence, foot care counseling, and glucose monitoring.\n- Rehabilitation Plan: Not documented\n- Prognosis: Not documented\n\nProgress Notes:\n- Clinical Progress: Not documented\n- Updates to Plan of Care: Not documented\n\nSummary and Recommendations:\n- Executive Summary: Patient uploaded record Hemoglobing/dL13.0 - 16.5 Colorimetric 14.5 RBC Countmillion/cmm4.5 - 5.5 Electrical impedance 4.79 Hematocrit%40 - 49\n- Recommendations: Close GP follow-up advised; monitor symptoms and urgent red flags."
+      },
+      "createdByPatient": true,
+      "createdAt": "2026-03-13T14:47:29.508Z",
+      "updatedAt": "2026-03-13T14:47:30.907Z"
+    },
+    {
+      "_id": "cc806892acc882f218854875",
+      "patient": "e754e1f485fc704fd90ea347",
+      "doctor": "348456bcdf2f8392d129ed5e",
+      "fileUrl": "",
+      "fileName": "",
+      "diagnosis": "cough",
+      "treatmentNotes": "Voice note captured. Symptoms: cough | Duration: 3 days",
+      "prescription": "azithromycin",
+      "reportType": "Voice Prescription",
+      "aiSummary": null,
+      "createdByPatient": false,
+      "createdAt": "2026-03-13T15:16:18.308Z",
+      "updatedAt": "2026-03-13T15:16:18.308Z"
+    },
+    {
+      "_id": "160bc40b2b3a94f18aac9dae",
+      "patient": "e754e1f485fc704fd90ea347",
+      "doctor": "505dfb786da950bcc8ad37cb",
+      "fileUrl": "",
+      "fileName": "",
+      "diagnosis": "Test Dx",
+      "treatmentNotes": "Test Notes",
+      "prescription": "Test Rx",
+      "reportType": "Consultation",
+      "aiSummary": null,
+      "createdByPatient": false,
+      "createdAt": "2026-03-13T15:18:39.562Z",
+      "updatedAt": "2026-03-13T15:18:39.562Z"
+    },
+    {
+      "_id": "2b1e0de9991ec523dcdee7cd",
+      "patient": "e754e1f485fc704fd90ea347",
+      "doctor": "193b8d4bcec9848a2f377110",
+      "fileUrl": "",
+      "fileName": "",
+      "diagnosis": "fever",
+      "treatmentNotes": "Voice note captured. Symptoms: fever | Duration: 2 days",
+      "prescription": "paracetamol",
+      "reportType": "Voice Prescription",
+      "aiSummary": null,
+      "createdByPatient": false,
+      "createdAt": "2026-03-13T15:18:57.511Z",
+      "updatedAt": "2026-03-13T15:18:57.511Z"
+    },
+    {
+      "_id": "7379e9d2babb13e34014d94a",
+      "patient": "7ac359edf290a540a7c3e806",
+      "doctor": null,
+      "fileUrl": "/uploads/1773415804627-869696398.pdf",
+      "fileName": "sterling-accuris-pathology-sample-report-unlocked.pdf",
+      "diagnosis": "Type 2 diabetes mellitus - uncontrolled",
+      "treatmentNotes": "Reinforce diabetic diet, medication adherence, foot care counseling, and glucose monitoring.",
+      "prescription": "Metformin 500 mg twice daily after meals",
+      "reportType": "Lab",
+      "aiSummary": {
+        "clinical_summary": "Patient uploaded record Hemoglobing/dL13.0 - 16.5 Colorimetric 14.5 RBC Countmillion/cmm4.5 - 5.5 Electrical impedance 4.79 Hematocrit%40 - 49",
+        "patient_friendly_summary": "Summary based on uploaded report: Patient uploaded record Hemoglobing/dL13.0 - 16.5 Colorimetric 14.5 RBC Countmillion/cmm4.5 - 5.5 Electrical impedance 4.79 Hematocrit%40 - 49",
+        "risk_flags": [
+          "LOW_OXYGEN",
+          "RENAL_MONITORING",
+          "GLUCOSE_POOR_CONTROL"
+        ],
+        "recommended_followup": "Close GP follow-up advised; monitor symptoms and urgent red flags.",
+        "extracted_report_fields": {
+          "diagnosis": "Type 2 diabetes mellitus - uncontrolled",
+          "treatment_notes": "Reinforce diabetic diet, medication adherence, foot care counseling, and glucose monitoring.",
+          "prescription": "Metformin 500 mg twice daily after meals",
+          "report_type": "Lab",
+          "key_findings": [
+            "Patient uploaded record",
+            "Hemoglobing/dL13.0 - 16.5",
+            "Colorimetric",
+            "14.5",
+            "RBC Countmillion/cmm4.5 - 5.5",
+            "Electrical impedance",
+            "4.79",
+            "Hematocrit%40 - 49"
+          ]
+        },
+        "patient_details": {
+          "name": "BIORAD VARIANT - II Haemoglobin Testing System",
+          "age": 47,
+          "date_of_birth": "Report Generated:     02/20/2023 14:04:40",
+          "gender": "Tube Number:2",
+          "blood_type": "",
+          "phone": "",
+          "address": "",
+          "identification_number": "Injection Number:     2575"
+        },
+        "gp_template": {
+          "patient_demographics": {
+            "name": "BIORAD VARIANT - II Haemoglobin Testing System",
+            "date_of_birth": "Report Generated:     02/20/2023 14:04:40",
+            "gender": "Tube Number:2",
+            "identification_number": "Injection Number:     2575"
+          },
+          "medical_history": {
+            "past_medical_history": "",
+            "family_history": "",
+            "social_history": "",
+            "allergies": ""
+          },
+          "current_clinical_status": {
+            "chief_complaint": "",
+            "history_of_present_illness": "",
+            "medications": "Metformin 500 mg twice daily after meals"
+          },
+          "diagnostic_findings": {
+            "laboratory_tests": "",
+            "imaging_studies": "",
+            "specialist_consultations": ""
+          },
+          "assessment": {
+            "diagnoses": "Type 2 diabetes mellitus - uncontrolled",
+            "problem_list": ""
+          },
+          "plan_of_care": {
+            "treatment_plan": "Reinforce diabetic diet, medication adherence, foot care counseling, and glucose monitoring.",
+            "rehabilitation_plan": "",
+            "prognosis": ""
+          },
+          "progress_notes": {
+            "clinical_progress": "",
+            "updates_to_plan_of_care": ""
+          },
+          "summary_and_recommendations": {
+            "executive_summary": "Patient uploaded record Hemoglobing/dL13.0 - 16.5 Colorimetric 14.5 RBC Countmillion/cmm4.5 - 5.5 Electrical impedance 4.79 Hematocrit%40 - 49",
+            "recommendations": "Close GP follow-up advised; monitor symptoms and urgent red flags."
+          }
+        },
+        "gp_note_text": "Patient Demographics:\n- Name: BIORAD VARIANT - II Haemoglobin Testing System\n- Date of Birth: Report Generated:     02/20/2023 14:04:40\n- Gender: Tube Number:2\n- Identification Number: Injection Number:     2575\n\nMedical History:\n- Past Medical History: Not documented\n- Family History: Not documented\n- Social History: Not documented\n- Allergies: Not documented\n\nCurrent Clinical Status:\n- Chief Complaint: Not documented\n- History of Present Illness: Not documented\n- Medications: Metformin 500 mg twice daily after meals\n\nDiagnostic Findings:\n- Laboratory Tests: Not documented\n- Imaging Studies: Not documented\n- Specialist Consultations: Not documented\n\nAssessment:\n- Diagnoses: Type 2 diabetes mellitus - uncontrolled\n- Problem List: Not documented\n\nPlan of Care:\n- Treatment Plan: Reinforce diabetic diet, medication adherence, foot care counseling, and glucose monitoring.\n- Rehabilitation Plan: Not documented\n- Prognosis: Not documented\n\nProgress Notes:\n- Clinical Progress: Not documented\n- Updates to Plan of Care: Not documented\n\nSummary and Recommendations:\n- Executive Summary: Patient uploaded record Hemoglobing/dL13.0 - 16.5 Colorimetric 14.5 RBC Countmillion/cmm4.5 - 5.5 Electrical impedance 4.79 Hematocrit%40 - 49\n- Recommendations: Close GP follow-up advised; monitor symptoms and urgent red flags."
+      },
+      "createdByPatient": true,
+      "createdAt": "2026-03-13T15:30:04.776Z",
+      "updatedAt": "2026-03-13T15:30:05.720Z"
+    }
+  ],
+  "prescriptions": [
+    {
+      "_id": "d29095ea6cc664aa2d06dadb",
+      "patient": "e754e1f485fc704fd90ea347",
+      "patientName": "Local Test",
+      "problem": "cough",
+      "diagnosis": "cough",
+      "prescription": "azithromycin",
+      "medicines": [
+        "azithromycin"
+      ],
+      "duration": "3 days",
+      "doctorId": "348456bcdf2f8392d129ed5e",
+      "sourceText": "Local Test has cough give azithromycin for three days",
+      "createdAt": "2026-03-13T15:16:18.307Z",
+      "updatedAt": "2026-03-13T15:16:18.307Z"
+    },
+    {
+      "_id": "7e68d3d88f68daf55ac4f09e",
+      "patient": "e754e1f485fc704fd90ea347",
+      "patientName": "Local Test",
+      "problem": "fever",
+      "diagnosis": "fever",
+      "prescription": "paracetamol",
+      "medicines": [
+        "paracetamol"
+      ],
+      "duration": "2 days",
+      "doctorId": "193b8d4bcec9848a2f377110",
+      "sourceText": "Local Test has fever prescribe paracetamol for two days",
+      "createdAt": "2026-03-13T15:18:57.508Z",
+      "updatedAt": "2026-03-13T15:18:57.508Z"
+    }
+  ],
+  "refreshTokens": [
+    {
+      "_id": "1b9231dcef0f9f08ae63d705",
+      "user": "e754e1f485fc704fd90ea347",
+      "tokenHash": "2fb9e688620b212b1b33429ac5475a2fcad7e6397c73208dd402db6c9d605723",
+      "expiresAt": "2026-02-20T04:26:08.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-02-13T04:26:08.392Z",
+      "updatedAt": "2026-02-13T04:26:08.392Z"
+    },
+    {
+      "_id": "17bbcd7756361ff1aefe6890",
+      "user": "e754e1f485fc704fd90ea347",
+      "tokenHash": "26fc1cdf4090b749c9ae76249a99efc192e8dd9e6316d51bbc5d90c264c243d2",
+      "expiresAt": "2026-02-20T04:26:08.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-02-13T04:26:08.534Z",
+      "updatedAt": "2026-02-13T04:26:08.534Z"
+    },
+    {
+      "_id": "5c7deffb06b71ff88428b1bb",
+      "user": "b8bb37daa5098368c995ec00",
+      "tokenHash": "dc6b78c8194fa546b359ed7f6dceac22d709ac496ca6afed9a0eaeffab395622",
+      "expiresAt": "2026-02-20T04:27:15.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-02-13T04:27:15.695Z",
+      "updatedAt": "2026-02-13T04:27:15.695Z"
+    },
+    {
+      "_id": "68dc010f135d3d8b0b1ecefd",
+      "user": "b8bb37daa5098368c995ec00",
+      "tokenHash": "1ed00344e46627e1580ae53f5f9c9b1352f9386b8aa1b59fcfdf3906b972b9a4",
+      "expiresAt": "2026-02-20T04:27:15.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-02-13T04:27:15.793Z",
+      "updatedAt": "2026-02-13T04:27:15.793Z"
+    },
+    {
+      "_id": "c3315c1045630554d6fc18af",
+      "user": "5cbf802ebad80b2422c5583e",
+      "tokenHash": "e54a0efa85e8cf25bffb18d676e0de69cddad780b767e40b871c4854b05e1b98",
+      "expiresAt": "2026-02-20T04:27:50.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-02-13T04:27:50.534Z",
+      "updatedAt": "2026-02-13T04:27:50.534Z"
+    },
+    {
+      "_id": "2087824cd1a5ca820c94e496",
+      "user": "b31b631a927af3e79794d9fb",
+      "tokenHash": "68bfe9dfbe42a1c80e26d899220668113334a13c2aa9e09956ad45760ee1e2de",
+      "expiresAt": "2026-02-20T04:28:27.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-02-13T04:28:27.607Z",
+      "updatedAt": "2026-02-13T04:28:27.607Z"
+    },
+    {
+      "_id": "1ad57345974aa440549aa002",
+      "user": "0c2aaf4988255d613796d28d",
+      "tokenHash": "842226e965c66b7604e2f6519eed25dbd7c7b975ac8eea5b08fdc07794218a64",
+      "expiresAt": "2026-02-20T04:29:07.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-02-13T04:29:07.751Z",
+      "updatedAt": "2026-02-13T04:29:07.751Z"
+    },
+    {
+      "_id": "a18c17256b657f6a3d638957",
+      "user": "fcc070ddd66ed5c2731f392f",
+      "tokenHash": "af7cc93359639a14605670dcd7dba4a99ef8b63aa84cb4ac786cd7231a8be4df",
+      "expiresAt": "2026-02-20T04:33:21.000Z",
+      "revokedAt": "2026-02-13T04:34:42.252Z",
+      "createdAt": "2026-02-13T04:33:21.376Z",
+      "updatedAt": "2026-02-13T04:34:42.252Z"
+    },
+    {
+      "_id": "39decf6bc28555a6163844cd",
+      "user": "4013f1a90e19554fe979d4da",
+      "tokenHash": "6d56dcf900b725a077871bf5878f95047e517a97c5283aea5959c70fb18fb987",
+      "expiresAt": "2026-02-20T04:35:19.000Z",
+      "revokedAt": "2026-02-13T04:40:29.449Z",
+      "createdAt": "2026-02-13T04:35:19.543Z",
+      "updatedAt": "2026-02-13T04:40:29.449Z"
+    },
+    {
+      "_id": "1cc6b75ed2e0f17c967901e8",
+      "user": "b3412e58a9d02df98c588da5",
+      "tokenHash": "6d4102a2789f444fed3974c0dfaa33e2123a8df6dcfa8326163b19c3e49bfdda",
+      "expiresAt": "2026-02-20T04:40:55.000Z",
+      "revokedAt": "2026-02-13T04:43:15.464Z",
+      "createdAt": "2026-02-13T04:40:55.503Z",
+      "updatedAt": "2026-02-13T04:43:15.464Z"
+    },
+    {
+      "_id": "7bcd25678dc0b995690ad6c1",
+      "user": "9e13c217538f7ff42fc59a31",
+      "tokenHash": "711f2fb33167657603a2f20fa7269c2870bb6295c9922511fec2f932da347d76",
+      "expiresAt": "2026-02-20T04:45:04.000Z",
+      "revokedAt": "2026-02-13T04:56:50.115Z",
+      "createdAt": "2026-02-13T04:45:04.061Z",
+      "updatedAt": "2026-02-13T04:56:50.115Z"
+    },
+    {
+      "_id": "dcb1e0fd441a1801ebd49327",
+      "user": "7987e7460142f84fb71b82b3",
+      "tokenHash": "b906c27b1852e25cdc0536e8ecc4cdcca51608637b6050fbf99d4f420c6afd15",
+      "expiresAt": "2026-02-20T08:20:34.000Z",
+      "revokedAt": "2026-02-13T08:29:04.637Z",
+      "createdAt": "2026-02-13T08:20:34.368Z",
+      "updatedAt": "2026-02-13T08:29:04.637Z"
+    },
+    {
+      "_id": "b4c30d95c6c72ec436f276d5",
+      "user": "7987e7460142f84fb71b82b3",
+      "tokenHash": "3968e970272d17e167249da67391277758ba86bfab00dda54d0dc627a20680c6",
+      "expiresAt": "2026-02-20T08:29:23.000Z",
+      "revokedAt": "2026-02-13T08:29:47.317Z",
+      "createdAt": "2026-02-13T08:29:23.428Z",
+      "updatedAt": "2026-02-13T08:29:47.317Z"
+    },
+    {
+      "_id": "8401a33d2a59caed83b650af",
+      "user": "5b94b4f6558858844fa5e267",
+      "tokenHash": "47d9463546d507ecd4e456bb2ad36dc8614c4e2ab1f6837cc9ace30c64c64bce",
+      "expiresAt": "2026-02-20T08:30:10.000Z",
+      "revokedAt": "2026-02-13T08:46:14.579Z",
+      "createdAt": "2026-02-13T08:30:10.345Z",
+      "updatedAt": "2026-02-13T08:46:14.579Z"
+    },
+    {
+      "_id": "bfde1c51cbc83e57cdce1253",
+      "user": "1ba2715ad20f32e276284b2e",
+      "tokenHash": "d3f3a393a7c5b50425bb4454df4655ff7876bf2b243e7e2881d1d28fbcb50bcc",
+      "expiresAt": "2026-02-20T08:54:45.000Z",
+      "revokedAt": "2026-02-13T09:12:05.630Z",
+      "createdAt": "2026-02-13T08:54:45.281Z",
+      "updatedAt": "2026-02-13T09:12:05.630Z"
+    },
+    {
+      "_id": "701f6f2bf512d4ea111afc70",
+      "user": "1ba2715ad20f32e276284b2e",
+      "tokenHash": "ea63894e9efdf7dd1e8e3e6caf42f7324a3076da6d65871d618e4df657a71265",
+      "expiresAt": "2026-02-20T09:12:05.000Z",
+      "revokedAt": "2026-02-13T09:12:05.926Z",
+      "createdAt": "2026-02-13T09:12:05.702Z",
+      "updatedAt": "2026-02-13T09:12:05.926Z"
+    },
+    {
+      "_id": "1798451c8fc3e7c827ec66aa",
+      "user": "1ba2715ad20f32e276284b2e",
+      "tokenHash": "62c96264b183a4925e4ce0aefb2cf9c275a1d5015d6368f2cc77f264f368c801",
+      "expiresAt": "2026-02-20T09:12:05.000Z",
+      "revokedAt": "2026-02-13T16:00:13.217Z",
+      "createdAt": "2026-02-13T09:12:05.973Z",
+      "updatedAt": "2026-02-13T16:00:13.217Z"
+    },
+    {
+      "_id": "a5624ed35e51b0982cd3a7d1",
+      "user": "1ba2715ad20f32e276284b2e",
+      "tokenHash": "d8fcb2a10d750a5505c4b206b197ef473604976d6af2c5d49e7155fbfe3adb89",
+      "expiresAt": "2026-02-20T16:00:13.000Z",
+      "revokedAt": "2026-02-13T16:00:13.354Z",
+      "createdAt": "2026-02-13T16:00:13.260Z",
+      "updatedAt": "2026-02-13T16:00:13.354Z"
+    },
+    {
+      "_id": "a4131633347c7cf52b08bd6d",
+      "user": "1ba2715ad20f32e276284b2e",
+      "tokenHash": "f948674bcbe8ccfd76edca569adc2e2812edf99c4396f83a475222b01213d7cb",
+      "expiresAt": "2026-02-20T16:00:13.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-02-13T16:00:13.360Z",
+      "updatedAt": "2026-02-13T16:00:13.360Z"
+    },
+    {
+      "_id": "73a536dc7348d6ffc540c004",
+      "user": "b1573b0bb9a5f2cd7b9d02f7",
+      "tokenHash": "505d321257d98f0bdf23bd1f0a261d9fa849174daecfdc87292feca81825cd64",
+      "expiresAt": "2026-03-20T14:44:35.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T14:44:35.206Z",
+      "updatedAt": "2026-03-13T14:44:35.206Z"
+    },
+    {
+      "_id": "34dca87533f5ad1cf5a27249",
+      "user": "7ac359edf290a540a7c3e806",
+      "tokenHash": "b7d93ee95b4d1eb389923bde552567c5691df11a10a6bb16c146b92a966b39b1",
+      "expiresAt": "2026-03-20T14:46:01.000Z",
+      "revokedAt": "2026-03-13T14:47:51.892Z",
+      "createdAt": "2026-03-13T14:46:01.108Z",
+      "updatedAt": "2026-03-13T14:47:51.892Z"
+    },
+    {
+      "_id": "cdd8248d3952b021da8a131d",
+      "user": "fb1c9a247d8315368997144b",
+      "tokenHash": "91b43741924d1429473272f2cfc680802aa9d7ad06f4b4be108b9c2ffebc66d8",
+      "expiresAt": "2026-03-20T14:48:15.000Z",
+      "revokedAt": "2026-03-13T15:26:49.242Z",
+      "createdAt": "2026-03-13T14:48:15.491Z",
+      "updatedAt": "2026-03-13T15:26:49.242Z"
+    },
+    {
+      "_id": "5f400a1c3caec5dc55e2704a",
+      "user": "348456bcdf2f8392d129ed5e",
+      "tokenHash": "84217f48b643c2a8d0dcc6b1d3a3e8cf58be973a9c2e09227eebed716e933d96",
+      "expiresAt": "2026-03-20T15:16:18.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:16:18.082Z",
+      "updatedAt": "2026-03-13T15:16:18.082Z"
+    },
+    {
+      "_id": "0782d7b8243b37797c2ac639",
+      "user": "348456bcdf2f8392d129ed5e",
+      "tokenHash": "3bd534ff835bd5e372ba69fe7fb2befc595b21113cda74a8fd314c8a2289674e",
+      "expiresAt": "2026-03-20T15:16:18.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:16:18.211Z",
+      "updatedAt": "2026-03-13T15:16:18.211Z"
+    },
+    {
+      "_id": "7118562be46a0adcce6c5ce1",
+      "user": "41742667b9beb9787be1ea76",
+      "tokenHash": "ad7e71cd86bb2537c8e866b4b3d5c39938d095f2c76dc90197c422eef2d077bb",
+      "expiresAt": "2026-03-20T15:18:07.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:18:07.480Z",
+      "updatedAt": "2026-03-13T15:18:07.480Z"
+    },
+    {
+      "_id": "3e88601ea592f1f78c5e40bc",
+      "user": "41742667b9beb9787be1ea76",
+      "tokenHash": "7241f1437a83f72fc757752b395e5c24b047c0c0c72c0dae7cb95afed4523dd7",
+      "expiresAt": "2026-03-20T15:18:07.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:18:07.579Z",
+      "updatedAt": "2026-03-13T15:18:07.579Z"
+    },
+    {
+      "_id": "94787575c27923aa92a874a6",
+      "user": "505dfb786da950bcc8ad37cb",
+      "tokenHash": "5d36b3adc8f23fdceee48afbcf3b4b13b07d99a8c8b193724590d2752c803616",
+      "expiresAt": "2026-03-20T15:18:39.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:18:39.444Z",
+      "updatedAt": "2026-03-13T15:18:39.444Z"
+    },
+    {
+      "_id": "9b64ff8143cc2347bec0c6a2",
+      "user": "505dfb786da950bcc8ad37cb",
+      "tokenHash": "211d688db23e5775f855eebfd426964c9a76a11e2f244ce7f675c4948fafb96c",
+      "expiresAt": "2026-03-20T15:18:39.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:18:39.544Z",
+      "updatedAt": "2026-03-13T15:18:39.544Z"
+    },
+    {
+      "_id": "73ab6503ab8c1795f2d03e9a",
+      "user": "193b8d4bcec9848a2f377110",
+      "tokenHash": "c1d397d84ba959f70f4d92606edb7a68e4f9c6ddc4b76c564cee4f76f0371e6a",
+      "expiresAt": "2026-03-20T15:18:57.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:18:57.362Z",
+      "updatedAt": "2026-03-13T15:18:57.362Z"
+    },
+    {
+      "_id": "81cb8ab0b32b5884528249fb",
+      "user": "193b8d4bcec9848a2f377110",
+      "tokenHash": "2e1795f35cedd3928d4e1ad912722f1597db7c1fac7dbe4354cce40c6f892485",
+      "expiresAt": "2026-03-20T15:18:57.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:18:57.484Z",
+      "updatedAt": "2026-03-13T15:18:57.484Z"
+    },
+    {
+      "_id": "a8eddb7c321d15d5459e7127",
+      "user": "fb1c9a247d8315368997144b",
+      "tokenHash": "e80131e846f1758d95ab20454665a51a96d2093b23df0b998c2388903cd92579",
+      "expiresAt": "2026-03-20T15:26:24.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:26:24.946Z",
+      "updatedAt": "2026-03-13T15:26:24.946Z"
+    },
+    {
+      "_id": "e3d9ced8760cc276ecfb7ea6",
+      "user": "fb1c9a247d8315368997144b",
+      "tokenHash": "8ad2d0bfd1c7efcacd4e4e0e95409012ef9314c0ba969e89b1e32fbf80970cdb",
+      "expiresAt": "2026-03-20T15:26:51.000Z",
+      "revokedAt": "2026-03-13T15:29:20.679Z",
+      "createdAt": "2026-03-13T15:26:51.602Z",
+      "updatedAt": "2026-03-13T15:29:20.679Z"
+    },
+    {
+      "_id": "b6ec30a8f86e462380946061",
+      "user": "7ac359edf290a540a7c3e806",
+      "tokenHash": "397221020df4f28587dcb1e0cad3ae704812834067e35f74cc03fa0a4b9e1712",
+      "expiresAt": "2026-03-20T15:29:41.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:29:41.495Z",
+      "updatedAt": "2026-03-13T15:29:41.495Z"
+    },
+    {
+      "_id": "395e3da4e28b2b6228eecd13",
+      "user": "7ac359edf290a540a7c3e806",
+      "tokenHash": "f32c6e91111ea4e65ff89c5419605d3db79f29374123a015d9d180f91ca18317",
+      "expiresAt": "2026-03-20T15:30:22.000Z",
+      "revokedAt": null,
+      "createdAt": "2026-03-13T15:30:22.376Z",
+      "updatedAt": "2026-03-13T15:30:22.376Z"
+    }
+  ]
+}
